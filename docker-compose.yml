@@ -6,8 +6,6 @@ services:
     restart: unless-stopped
     command: --port 8080 --name ${HELLO_NAME:-hello}
     environment:
-      # Change this value and push to test that polling picks up a git change.
       GITOPS_TEST_VERSION: "1"
-    ports:
-      # Tailscale IP of or-ag-vnic-dev-003 only; not public.
+    ports:.
       - "100.79.41.26:8081:8080"
