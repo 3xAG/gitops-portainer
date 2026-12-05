@@ -6,6 +6,6 @@ services:
     restart: unless-stopped
     command: --port 8080 --name ${HELLO_NAME:-hello}
     environment:
-      GITOPS_TEST_VERSION: "1"
+      GITOPS_TEST_VERSION: "2"
     ports:
       - "100.79.41.26:8081:8080"
