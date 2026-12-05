@@ -1,0 +1,13 @@
+# Portainer GitOps test stack. Safe to delete.
+services:
+  hello:
+    image: traefik/whoami:v1.10
+    container_name: gitops-hello
+    restart: unless-stopped
+    command: --port 8080 --name ${HELLO_NAME:-hello}
+    environment:
+      # Change this value and push to test that polling picks up a git change.
+      GITOPS_TEST_VERSION: "1"
+    ports:
+      # Tailscale IP of or-ag-vnic-dev-003 only; not public.
+      - "100.111.141.106:8081:8080"
