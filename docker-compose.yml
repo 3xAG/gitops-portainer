@@ -7,5 +7,5 @@ services:
     command: --port 8080 --name ${HELLO_NAME:-hello}
     environment:
       GITOPS_TEST_VERSION: "1"
-    ports:.
+    ports:
       - "100.79.41.26:8081:8080"
