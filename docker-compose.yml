@@ -10,4 +10,4 @@ services:
       GITOPS_TEST_VERSION: "1"
     ports:
       # Tailscale IP of or-ag-vnic-dev-003 only; not public.
-      - "100.111.141.106:8081:8080"
+      - "100.79.41.26:8081:8080"
